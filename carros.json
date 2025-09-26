@@ -4,12 +4,7 @@
       "Name": "Lamborghini Aventador SVJ",
       "Manufacturer": "Lamborghini",
       "Country": "Italia",
-      "Characteristics": [
-         "V12",
-         "770 hp",
-         "0-100 km/h en 2.8 s",
-         "Traction: RWD"
-      ],
+      "Characteristics": ["V12","770 hp","0-100 km/h en 2.8 s","Traction: RWD"],
       "Price": 573000,
       "ImageUrl": "https://images.hdqwalls.com/wallpapers/2018-lamborghini-aventador-svj-fp.jpg",
       "Latitude": 44.8489,
@@ -20,12 +15,7 @@
       "Name": "Ferrari LaFerrari",
       "Manufacturer": "Ferrari",
       "Country": "Italia",
-      "Characteristics": [
-         "V12 + Electric",
-         "950 hp",
-         "Híbrido",
-         "0-100 km/h en 2.6 s"
-      ],
+      "Characteristics": ["V12 + Electric","950 hp","Híbrido","0-100 km/h en 2.6 s"],
       "Price": 1400000,
       "ImageUrl": "https://s1.cdn.autoevolution.com/images/gallery/FERRARILaFerrari-4797_5.jpg",
       "Latitude": 44.5207,
@@ -36,12 +26,7 @@
       "Name": "Bugatti Chiron",
       "Manufacturer": "Bugatti",
       "Country": "Francia",
-      "Characteristics": [
-         "W16",
-         "1500 hp",
-         "Top speed > 400 km/h",
-         "7-speed DSG"
-      ],
+      "Characteristics": ["W16","1500 hp","Top speed > 400 km/h","7-speed DSG"],
       "Price": 3000000,
       "ImageUrl": "https://4kwallpapers.com/images/wallpapers/bugatti-chiron-2560x1440-9868.jpg",
       "Latitude": 48.4794,
@@ -52,12 +37,7 @@
       "Name": "DBS Superleggera",
       "Manufacturer": "Aston Martin",
       "Country": "Londres, Inglaterra",
-      "Characteristics": [
-         "V12 5.2L Twin-Turbo",
-         "715 hp",
-         "0-100 km/h en 3.4 s",
-         "Velocidad máxima 340 km/h"
-      ],
+      "Characteristics": ["V12 5.2L Twin-Turbo","715 hp","0-100 km/h en 3.4 s","Velocidad máxima 340 km/h"],
       "Price": 130000,
       "ImageUrl": "https://tse3.mm.bing.net/th/id/OIP.BZmRCgQkJKEpUDb1-Ed4oAHaEK?rs=1&pid=ImgDetMain&o=7&rm=3",
       "Latitude": 52.1951,
@@ -68,12 +48,7 @@
       "Name": "Porsche 911 GT3 RS",
       "Manufacturer": "Porsche",
       "Country": "Alemania",
-      "Characteristics": [
-         "Bóxer 6 cilindros 4.0L",
-         "525 hp",
-         "Atmosférico",
-         "0-100 km/h en 3.2 s"
-      ],
+      "Characteristics": ["Bóxer 6 cilindros 4.0L","525 hp","Atmosférico","0-100 km/h en 3.2 s"],
       "Price": 1400000,
       "ImageUrl": "https://th.bing.com/th/id/R.26fdcb30eeb3088d06c4d6e010921334?rik=5tK%2fzm9iEgX%2f%2fw&pid=ImgRaw&r=0",
       "Latitude": 44.5207,
@@ -84,11 +59,7 @@
       "Name": "McLaren P1",
       "Manufacturer": "McLaren",
       "Country": "Reino Unido",
-      "Characteristics": [
-         "V8 Twin-Turbo Híbrido",
-         "903 hp",
-         "Velocidad máxima 350 km/h"
-      ],
+      "Characteristics": ["V8 Twin-Turbo Híbrido","903 hp","Velocidad máxima 350 km/h"],
       "Price": 1200000,
       "ImageUrl": "https://th.bing.com/th/id/R.f7c589ff3d3489cbafdd938f47423393?rik=Wq1Eh0pAzHKmXQ&pid=ImgRaw&r=0",
       "Latitude": 51.3351,
@@ -99,11 +70,7 @@
       "Name": "Porsche 918 Spyder",
       "Manufacturer": "Porsche",
       "Country": "Alemania",
-      "Characteristics": [
-         "V8 + Motores eléctricos",
-         "887 hp",
-         "Híbrido enchufable"
-      ],
+      "Characteristics": ["V8 + Motores eléctricos","887 hp","Híbrido enchufable"],
       "Price": 845000,
       "ImageUrl": "https://www.classicdriver.com/sites/default/files/styles/colorbox/public/cars_images/feed_543091/poster_2842.jpg?itok=o0-PEr1Q",
       "Latitude": 48.7411,
@@ -114,11 +81,7 @@
       "Name": "Koenigsegg Jesko",
       "Manufacturer": "Koenigsegg",
       "Country": "Suecia",
-      "Characteristics": [
-         "V8 Twin-Turbo",
-         "1280 hp",
-         "Velocidad máxima 480 km/h"
-      ],
+      "Characteristics": ["V8 Twin-Turbo","1280 hp","Velocidad máxima 480 km/h"],
       "Price": 3000000,
       "ImageUrl": "https://tse2.mm.bing.net/th/id/OIP.ASGN27S8ZLEFJoODkflJcgHaE8?rs=1&pid=ImgDetMain&o=7&rm=3",
       "Latitude": 56.0489,
@@ -129,11 +92,7 @@
       "Name": "Aston Martin Valkyrie",
       "Manufacturer": "Aston Martin",
       "Country": "Reino Unido",
-      "Characteristics": [
-         "V12 + Híbrido",
-         "1160 hp",
-         "Diseño F1"
-      ],
+      "Characteristics": ["V12 + Híbrido","1160 hp","Diseño F1"],
       "Price": 3000000,
       "ImageUrl": "https://techprincess.it/wp-content/uploads/2021/11/valkryie-hero-quality.jpg",
       "Latitude": 52.1951,
@@ -144,11 +103,7 @@
       "Name": "Pagani Huayra",
       "Manufacturer": "Pagani",
       "Country": "Italia",
-      "Characteristics": [
-         "V12 Twin-Turbo AMG",
-         "730 hp",
-         "Carrocería en fibra de carbono"
-      ],
+      "Characteristics": ["V12 Twin-Turbo AMG","730 hp","Carrocería en fibra de carbono"],
       "Price": 1400000,
       "ImageUrl": "https://cdn.topgear.es/sites/navi.axelspringer.es/public/media/image/pagani-huayra-bc.jpg",
       "Latitude": 44.8176,
